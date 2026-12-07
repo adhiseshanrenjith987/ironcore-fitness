@@ -19,7 +19,7 @@ function selectPlan(planName) {
     interestDropdown.value = planName;
 }
 
-// Handle Trial Booking Form Submission
+// Handle Trial Booking Form Submission with WhatsApp Redirect
 const trialForm = document.getElementById('trialForm');
 const formMessage = document.getElementById('formMessage');
 
@@ -27,9 +27,14 @@ trialForm.addEventListener('submit', function(e) {
     e.preventDefault();
 
     const name = document.getElementById('fullName').value.trim();
+    const phone = document.getElementById('phone').value.trim();
     const interest = document.getElementById('interest').value;
     const slot = document.getElementById('slot').value;
 
-    formMessage.textContent = `Thanks, ${name}! Your request for "${interest}" (${slot}) is confirmed. Our desk will call you shortly.`;
+    const message = `Hi IronCore Fitness, I'm ${name} (${phone}). I'd like to book: ${interest} for the ${slot} slot.`;
+    const whatsappURL = `https://wa.me/9207787543?text=${encodeURIComponent(message)}`;
+
+    formMessage.textContent = `Thanks, ${name}! Redirecting you to WhatsApp to confirm your slot...`;
+    window.open(whatsappURL, '_blank');
     trialForm.reset();
 });
