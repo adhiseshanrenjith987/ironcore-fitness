@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONCORE FITNESS | Strength & Conditioning Studio - Kota</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-name">IRONCORE <span>FITNESS</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#plans">Membership</a>
+                <a href="#contact" class="btn-nav">Free Trial</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <p class="hero-tag">TALWANDI, KOTA</p>
+            <h1>BUILD REAL STRENGTH.<br>NO SHORTCUTS.</h1>
+            <p class="hero-sub">Calibrated free weights, dedicated boxing & conditioning turf, and no-nonsense coaching built for serious training.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Book a Free Trial</a>
+                <a href="#plans" class="btn-secondary">View Plans</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2 class="section-title">BUILT FOR CONSISTENCY</h2>
+                <p>IronCore Fitness was founded in Kota with one goal: eliminate overcrowded floors and broken machines. Whether you are lifting heavy, cutting weight, or training for combat conditioning, our space is designed to keep you focused.</p>
+                <ul class="highlights">
+                    <li><strong>5,000 sq. ft.</strong> dedicated training floor with shock-absorbent lifting platforms</li>
+                    <li><strong>Certified Floor Trainers</strong> available during all operating hours</li>
+                    <li><strong>Flexible Timings:</strong> 5:30 AM – 10:30 PM (Monday to Saturday)</li>
+                </ul>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3>5,000+</h3>
+                    <p>Sq. Ft. Floor Area</p>
+                </div>
+                <div class="stat-box">
+                    <h3>17 Hrs</h3>
+                    <p>Daily Access</p>
+                </div>
+                <div class="stat-box">
+                    <h3>100%</h3>
+                    <p>Calibrated Plates</p>
+                </div>
+                <div class="stat-box">
+                    <h3>4 Zones</h3>
+                    <p>Specialized Training</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section dark-alt">
+        <div class="container">
+            <h2 class="section-title center">TRAINING ZONES</h2>
+            <p class="section-sub center">Everything you need under one roof—zero fluff.</p>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Strength & Free Weights</h3>
+                    <p>Olympic lifting platforms, heavy dumbbells up to 50 kg, power racks, and plate-loaded machines.</p>
+                </div>
+                <div class="card">
+                    <h3>Cardio & Endurance</h3>
+                    <p>Commercial treadmills, Concept2 rowing ergometers, assault air bikes, and stair climbers.</p>
+                </div>
+                <div class="card">
+                    <h3>Boxing & Conditioning</h3>
+                    <p>Heavy leather punching bags, speed bags, agility turf, battle ropes, and kettlebell racks.</p>
+                </div>
+                <div class="card">
+                    <h3>Recovery & Steam</h3>
+                    <p>Clean locker rooms, filtered hydration stations, and weekend steam bath access for recovery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Plans Section -->
+    <section id="plans" class="section">
+        <div class="container">
+            <h2 class="section-title center">MEMBERSHIP PLANS</h2>
+            <p class="section-sub center">Transparent pricing. Zero hidden registration charges.</p>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Monthly</h3>
+                    <div class="price">₹1,800<span>/mo</span></div>
+                    <ul>
+                        <li>Full Gym & Cardio Access</li>
+                        <li>General Floor Trainer Support</li>
+                        <li>Locker Room Access</li>
+                    </ul>
+                    <a href="#contact" class="btn-outline" onclick="selectPlan('Monthly (₹1,800)')">Choose Monthly</a>
+                </div>
+
+                <div class="price-card featured">
+                    <span class="badge">MOST POPULAR</span>
+                    <h3>Quarterly</h3>
+                    <div class="price">₹4,500<span>/3 mos</span></div>
+                    <ul>
+                        <li>Full Gym, Cardio & Boxing Zone</li>
+                        <li>Initial Body Composition Assessment</li>
+                        <li>Custom Workout Split Plan</li>
+                        <li>Weekend Steam Access</li>
+                    </ul>
+                    <a href="#contact" class="btn-primary full-width" onclick="selectPlan('Quarterly (₹4,500)')">Choose Quarterly</a>
+                </div>
+
+                <div class="price-card">
+                    <h3>Annual</h3>
+                    <div class="price">₹13,500<span>/yr</span></div>
+                    <ul>
+                        <li>All-Zone Unlimited Access</li>
+                        <li>Monthly Progress & Diet Review</li>
+                        <li>2 Free Guest Passes per Month</li>
+                        <li>Unlimited Steam & Locker Access</li>
+                    </ul>
+                    <a href="#contact" class="btn-outline" onclick="selectPlan('Annual (₹13,500)')">Choose Annual</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Free Trial Section -->
+    <section id="contact" class="section dark-alt">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h2 class="section-title">CLAIM YOUR FREE TRIAL</h2>
+                <p>Drop by for a free 1-day workout session and check out the equipment before deciding.</p>
+                
+                <div class="info-item">
+                    <strong>Location:</strong>
+                    <p>2nd Floor, Main Road, Talwandi, Kota, Rajasthan 324005</p>
+                </div>
+                <div class="info-item">
+                    <strong>Timings:</strong>
+                    <p>Mon – Sat: 5:30 AM – 10:30 PM | Sun: 7:00 AM – 12:00 PM</p>
+                </div>
+                <div class="info-item">
+                    <strong>Phone & Email:</strong>
+                    <p>+91 98765 43210 | contact@ironcorekota.in</p>
+                </div>
+            </div>
+
+            <form class="trial-form" id="trialForm">
+                <h3>Book a Session</h3>
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="interest">Interested In</label>
+                    <select id="interest">
+                        <option value="Free 1-Day Trial">Free 1-Day Trial</option>
+                        <option value="Monthly (₹1,800)">Monthly Plan (₹1,800)</option>
+                        <option value="Quarterly (₹4,500)">Quarterly Plan (₹4,500)</option>
+                        <option value="Annual (₹13,500)">Annual Plan (₹13,500)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="slot">Preferred Time Slot</label>
+                    <select id="slot">
+                        <option value="Morning (6:00 AM - 10:00 AM)">Morning (6:00 AM – 10:00 AM)</option>
+                        <option value="Evening (5:00 PM - 9:30 PM)">Evening (5:00 PM – 9:30 PM)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary full-width">Confirm Booking</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="brand-name">IRONCORE <span>FITNESS</span></p>
+            <p class="copyright">&copy; 2026 IronCore Fitness Kota. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
